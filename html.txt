@@ -1,0 +1,27 @@
+<div class="px-12 -mt-10 relative z-30">
+    <div class="flex gap-4 overflow-x-auto no-scrollbar pb-4">
+        <a href="#" class="px-6 py-2 rounded-full border border-white bg-white text-black whitespace-nowrap font-medium transition hover:bg-gray-200">
+            All
+        </a>
+
+        <a href="https://www.netflix.com" target="_blank" class="px-6 py-2 rounded-full border border-gray-600 text-white hover:border-white whitespace-nowrap transition">
+            Netflix
+        </a>
+
+        <a href="https://www.disneyplus.com" target="_blank" class="px-6 py-2 rounded-full border border-gray-600 text-white hover:border-white whitespace-nowrap transition">
+            Disney+
+        </a>
+
+        <a href="https://www.primevideo.com" target="_blank" class="px-6 py-2 rounded-full border border-gray-600 text-white hover:border-white whitespace-nowrap transition">
+            Prime Video
+        </a>
+
+        <a href="https://www.max.com" target="_blank" class="px-6 py-2 rounded-full border border-gray-600 text-white hover:border-white whitespace-nowrap transition">
+            HBO Max
+        </a>
+
+        <a href="https://www.hulu.com" target="_blank" class="px-6 py-2 rounded-full border border-gray-600 text-white hover:border-white whitespace-nowrap transition">
+            Hulu
+        </a>
+    </div>
+</div>
